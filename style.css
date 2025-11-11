@@ -1,0 +1,104 @@
+body{
+    padding: 0;
+    margin: 0;}
+    .cointainer{
+        width:20%;
+        height: 55vh;
+        /* border: 2px solid black; */
+        border-radius: 5px;
+        background-color: rgba(0,0,0, 0.8);
+
+    }
+    .section{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+      height: 100%;
+      width: 100%;
+      gap: none;
+
+    }
+     input{
+        height: 100px;
+    width: 312px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    
+
+
+}
+
+        .btn{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column ;
+            padding: 20px;
+
+
+        }
+        
+        .btnyello{
+            background-color: orange;
+            align-items: center;
+            color: white;
+            padding: 10px 20px 20px 20px;
+            font-size: 20px;
+            border: none;
+            border-radius: 5px;  
+
+        }
+        .btnorange{
+            background-color: orange;
+            align-items: center;
+            color: white;
+            padding: 10px 20px 20px 20px;
+            font-size: 20px;
+            border: none;
+            border-radius: 5px;  
+
+        }
+        .btnred{
+            background-color: red;
+            align-items: center;
+            color: white;
+            padding: 10px 20px 20px 20px;
+            font-size: 20px;
+            border: none;
+            border-radius: 5px;  
+
+        }
+        .btn1{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            padding-bottom: 20px;
+        }
+.btn2{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            padding-bottom: 20px;
+        }
+
+    .btn3{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            padding-bottom: 20px;
+        }
+
+    .btn4{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            padding-bottom: 20px;
+        }
+
+    
