@@ -1,0 +1,1 @@
+This is a simple Calculator application that allows users to perform basic arithmetic operations such as addition, subtraction, multiplication, and division. It is designed with a clean and user-friendly interface for quick and easy calculations.
